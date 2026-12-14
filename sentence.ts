@@ -1,2 +1,2 @@
 export const sentence: string =
-  "$93,800 at Friday's close: Dec 18's quarterly expiry walls price to the 94k max-pain, so dealers fighting gamma drag it home while everyone else is already on a beach.";
+  "$92,400 next Friday: Dec 18 monthly options expire and max-pain pins the tape to $93k, so the dealers who sold gamma are contractually obliged to buy every dip and call it risk management.";
