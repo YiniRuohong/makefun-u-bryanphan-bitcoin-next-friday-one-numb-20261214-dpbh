@@ -1,3 +1,5 @@
+// Writes the bounty entry sentence to the file named by MAKEFUN_OUTPUT
+// (default /output/entry.txt), creating parent directories as needed.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
@@ -16,6 +18,7 @@ function main(): void {
   }
 
   mkdirSync(dirname(outPath), { recursive: true });
+  console.log(entry);
   writeFileSync(outPath, entry, "utf8");
   console.log(entry.length);
 }
